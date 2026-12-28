@@ -3,8 +3,8 @@
 ## 1. Project overview
 
 - **Project name:** CloudWise
-- **Name:** `[Your Name]`
-- **Roll number:** `[Your Roll Number]`
+- **Name:** `Shreshtha Srivastava`
+- **Roll number:** `2500320101114`
 - **Problem chosen:** Problem 2 — Cloud Hackathon 2026 (Fundamental Cloud Computing, `25VA302`)
 - **Summary:** Recommends cloud models, compares monthly costs, and simulates 24-hour elastic scaling.
 
@@ -106,5 +106,5 @@ Invalid inputs return HTTP `400` with field-level messages. Unknown scenario UUI
 ## 8. Declaration
 
 Example:
-- Author: `Shreshtha Srivastava` (`2500320101016`)
+- Author: `Shreshtha Srivastava` (`2500320101114`)
 - AI tools used: `Chatgpt and Claude`
