@@ -98,15 +98,13 @@ Invalid inputs return HTTP `400` with field-level messages. Unknown scenario UUI
 
 ## 7. Important links
 
-- **Live demo:** `[Add Vercel URL after deployment]`
-- **Health endpoint:** `[Add Vercel URL]/health`
-- **GitHub repository:** https://github.com/Shouryatyagi0947/Cloud_computing_project
+- **Live demo:** https://cloudwise-six-blush.vercel.app/
+- **Health endpoint:** https://cloudwise-six-blush.vercel.app/health
+- **GitHub repository:** https://github.com/ShreshthaSrivastava596/Cloud-computing-aws.git
 - **Demo video:** `[Add demo video link]`
 
 ## 8. Declaration
 
-`[State clearly that this submission is your own work and list any AI tools used during development.]`
-
 Example:
-- Author: `[Your Name]` (`[Your Roll Number]`)
-- AI tools used: `[e.g., list the assistant(s) used and what parts you reviewed, edited, and verified yourself.]`
+- Author: `Shreshtha Srivastava` (`2500320101016`)
+- AI tools used: `Chatgpt and Claude`
