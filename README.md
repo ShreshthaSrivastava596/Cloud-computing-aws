@@ -101,7 +101,7 @@ Invalid inputs return HTTP `400` with field-level messages. Unknown scenario UUI
 - **Live demo:** https://cloudwise-six-blush.vercel.app/
 - **Health endpoint:** https://cloudwise-six-blush.vercel.app/health
 - **GitHub repository:** https://github.com/ShreshthaSrivastava596/Cloud-computing-aws.git
-- **Demo video:** `[Add demo video link]`
+- **Demo video:** https://drive.google.com/drive/folders/1d_cuj2MbWEqNzrOyoVbqumx-MXErGqNJ?usp=drive_link
 
 ## 8. Declaration
 
